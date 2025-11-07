@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+html, body, #__next { height: 100%; }
+
+body {
+  @apply bg-gradient-to-br from-brand-50 via-white to-brand-100 text-slate-800 antialiased;
+}
+
+/* A4 ratio container for on-screen preview */
+.a4 {
+  width: 794px; /* 96 DPI approx A4 width */
+  height: 1123px; /* 96 DPI approx A4 height */
+}
+
+@media (max-width: 900px) {
+  .a4 { width: 100%; height: auto; aspect-ratio: 794/1123; }
+}
